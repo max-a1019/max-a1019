@@ -14,5 +14,3 @@ Me gusta aprender de forma práctica: diseñar laboratorios, documentar lo que f
 ## Proyecto destacado
 
 - [Red bancaria segmentada con VLAN en Packet Tracer](https://github.com/max-a1019/red-bancaria-vlan-packet-tracer): laboratorio con VLAN, Port Security y Wi-Fi WPA2.
-
-Gracias por visitar mi perfil.
