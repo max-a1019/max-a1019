@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy max-a1019 👋
 
-<!--
-**max-a1019/max-a1019** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante en la **UNADM**, desde **Campeche, México**, interesado en **redes** y **ciberseguridad**.
 
-Here are some ideas to get you started:
+Me gusta aprender de forma práctica: diseñar laboratorios, documentar lo que funciona y mejorar cada proyecto paso a paso.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Intereses
+
+- Redes de computadoras y segmentación con VLAN
+- Seguridad en redes y buenas prácticas
+- Cisco Packet Tracer y laboratorios de práctica
+- Documentación técnica clara
+
+## Proyecto destacado
+
+- [Red bancaria segmentada con VLAN en Packet Tracer](https://github.com/max-a1019/red-bancaria-vlan-packet-tracer): laboratorio con VLAN, Port Security y Wi-Fi WPA2.
+
+Gracias por visitar mi perfil.
